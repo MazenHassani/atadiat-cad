@@ -1,7 +1,15 @@
-# Atadiat CAD
+# Atadiat - Soldering Kit Box Design
 
-AutoCAD drawings for the Atadiat project.
+Laser-cut box design for a soldering kit, created while working at [Atadiat](http://atadiat.com/).
 
-**Built:** CAD project
+![Atadiat Soldering Kit Box](atadiat-cad.jpg)
 
-**Note:** DWG files - you'll need to add preview images later.
+This AutoCAD design was used to laser-cut the packaging box for a soldering practice kit. The design includes precise measurements for assembly and features cutouts for the soldering iron, components, and accessories.
+
+**Built:** While working at Atadiat
+**Format:** AutoCAD `.dwg` files
+**Manufacturing:** Laser cutting
+
+## What's in here
+- `*.dwg` - AutoCAD drawings for the box design
+- `atadiat-cad.jpg` - Rendered view of the final box design
